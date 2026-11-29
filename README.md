@@ -318,9 +318,10 @@ More: [docs/architecture/ARCHITECTURE.md](docs/architecture/ARCHITECTURE.md).
 
 ## Roadmap
 
-GraphQL and more SQL dialects · OAuth 2.0 client credentials · attachment transfer · creating
-destination tables · editing connections in Studio · PostgreSQL state backend and remote
-authenticated MCP · optional AI mapping providers that see metadata only · ready-made binaries.
+The plan to version 1.0 is in [docs/ROADMAP.md](docs/ROADMAP.md). In short: ready-made binaries,
+then a signed migration certificate that can be verified offline, then rehearsal runs that find
+problems before cutover, then more systems (MySQL, SQL Server, Excel). Version 1.0 is a promise
+that the certificate format and the command line stay stable.
 
 ## Contributing · License
 

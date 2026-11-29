@@ -238,18 +238,21 @@ async fn no_such_page_past_the_end_finishes_the_listing() {
 /// must hang up shortly after its 32 MiB limit instead of buffering everything first.
 #[tokio::test(flavor = "multi_thread")]
 async fn an_oversized_response_is_refused_while_it_arrives() {
-    const LIMIT: usize = 32 * 1024 * 1024;
+    const OFFERED: usize = 256 * 1024 * 1024;
     // size not announced: stopped while streaming
     let api = serve(Api { endless: Some(false), ..Default::default() }).await;
     let e = read_all(connect(&api.base, by_offset()).await).await.unwrap_err();
     assert!(e.message.contains("larger than 32 MiB"), "{}", e.message);
     assert_eq!(e.class, ErrorClass::Validation);
     let sent = api.body_bytes_sent.load(Ordering::SeqCst);
-    assert!(sent < 2 * LIMIT, "download was cut off near the limit, but the server got to send {} MiB", sent / (1024 * 1024));
+    // What the server managed to write includes whatever the operating system buffered on the way
+    // (76 MiB on a Windows CI runner), so the check is that it was stopped well short of the
+    // 256 MiB it offers, not how close to the limit it got.
+    assert!(sent < OFFERED / 2, "the download was not cut off: the server got to send {} MiB", sent / (1024 * 1024));
     // size announced: refused before the body is read
     let api = serve(Api { endless: Some(true), ..Default::default() }).await;
     let e = read_all(connect(&api.base, by_offset()).await).await.unwrap_err();
     assert!(e.message.contains("larger than 32 MiB"), "{}", e.message);
     let sent = api.body_bytes_sent.load(Ordering::SeqCst);
-    assert!(sent < LIMIT, "nothing near the limit was downloaded, but the server got to send {} MiB", sent / (1024 * 1024));
+    assert!(sent < OFFERED / 2, "the download was not refused: the server got to send {} MiB", sent / (1024 * 1024));
 }

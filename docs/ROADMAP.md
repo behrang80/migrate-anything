@@ -35,7 +35,7 @@ Goal: a stranger finishes the demo in ten minutes.
 
 | Work | Notes |
 |---|---|
-| Version renumbered from `1.0.0-rc.1` to `0.9.0` | Workspace version, lock file, documents, the draft release notes |
+| ✅ Version renumbered from `1.0.0-rc.1` to `0.9.0` | Done 2026-11-29: workspace version, lock file, documents, the draft release notes |
 | Green CI on every platform | Tests on Windows, macOS and Linux; PostgreSQL run; release builds; benchmark smoke |
 | Release workflow | Builds binaries for Windows x86-64, macOS arm64 and Linux x86-64 when a version tag is pushed; attaches checksums |
 | Third-party notices | Generated from the dependency tree and shipped with every binary |

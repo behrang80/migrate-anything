@@ -1,6 +1,6 @@
 # Migrate Anything — Architecture
 
-Status: in development (working version 1.0.0-rc.1, not released). This document describes what
+Status: in development (version 0.9.0, not released). This document describes what
 is implemented. Where something is designed-for but not implemented, it says so explicitly.
 
 ## 1. Goals and non-goals

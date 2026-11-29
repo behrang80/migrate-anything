@@ -27,7 +27,7 @@ hosts or secrets. Unknown fields are rejected.
     "fields": [ { "name": "tech_id", "field_type": "string", "required": true } ],
     "relationships": []
   }],
-  "provenance": { "generated_by": "connector-factory/openapi@1.0.0-rc.1", "generated_at": "…",
+  "provenance": { "generated_by": "connector-factory/openapi@0.9.0", "generated_at": "…",
                   "source_document_sha256": "…", "notes": ["…"] }
 }
 ```

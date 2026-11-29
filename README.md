@@ -29,8 +29,8 @@
 
 ## Start in two steps
 
-> **Status:** in development. Nothing has been released yet: `1.0.0-rc.1` is a working version
-> number, and things can still change. Verified on Windows. Until there is a release, try it
+> **Status:** in development. Nothing has been released yet: the current version is `0.9.0`,
+> and things can still change until 1.0. Verified on Windows. Until there is a release, try it
 > against test systems or copies of your data. There are no ready-made downloads yet, so the
 > first start builds from source.
 

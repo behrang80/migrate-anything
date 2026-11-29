@@ -1,8 +1,11 @@
 # Changelog
 
-## 1.0.0-rc.1 — 2026-11-23 (unreleased, for owner review)
+## 0.9.0 — unreleased
 
-First release candidate.
+First public version. Until 2026-11-29 it was numbered `1.0.0-rc.1`; it was renumbered because
+1.0 is reserved for a stability promise (see docs/ROADMAP.md). The built-in connectors carry the
+application version, so a plan approved under `1.0.0-rc.1` no longer matches and has to be
+planned and approved again.
 
 ### Added
 * Rust workspace: shared contracts, SQLite persistence with versioned migrations, security

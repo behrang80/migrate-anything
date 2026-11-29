@@ -1,6 +1,6 @@
-# Migrate Anything 1.0.0-rc.1 — release notes (draft, not published)
+# Migrate Anything 0.9.0 — release notes (draft, not published)
 
-The first release candidate of a Rust, MCP-first, local-first universal migration platform.
+The first public version of a Rust, MCP-first, local-first universal migration platform.
 
 ## Highlights
 * **Studio.** Run `migrate-anything` and a local web interface opens: connect two systems, check

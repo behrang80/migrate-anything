@@ -1601,7 +1601,7 @@ checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 
 [[package]]
 name = "ma-bench"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "chrono",
  "ma-core",
@@ -1615,7 +1615,7 @@ dependencies = [
 
 [[package]]
 name = "ma-connector-factory"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "chrono",
  "ma-connector-rest",
@@ -1628,7 +1628,7 @@ dependencies = [
 
 [[package]]
 name = "ma-connector-files"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "async-trait",
  "chrono",
@@ -1644,7 +1644,7 @@ dependencies = [
 
 [[package]]
 name = "ma-connector-postgres"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "async-trait",
  "base64 0.23.1",
@@ -1661,7 +1661,7 @@ dependencies = [
 
 [[package]]
 name = "ma-connector-rest"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "async-trait",
  "base64 0.23.1",
@@ -1679,7 +1679,7 @@ dependencies = [
 
 [[package]]
 name = "ma-connector-sdk"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "async-trait",
  "ma-types",
@@ -1689,7 +1689,7 @@ dependencies = [
 
 [[package]]
 name = "ma-core"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "chrono",
  "ma-connector-factory",
@@ -1716,7 +1716,7 @@ dependencies = [
 
 [[package]]
 name = "ma-example-api"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "axum",
  "serde",
@@ -1726,7 +1726,7 @@ dependencies = [
 
 [[package]]
 name = "ma-execution"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "getrandom 0.4.3",
  "ma-connector-sdk",
@@ -1740,7 +1740,7 @@ dependencies = [
 
 [[package]]
 name = "ma-mapping"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "async-trait",
  "chrono",
@@ -1755,7 +1755,7 @@ dependencies = [
 
 [[package]]
 name = "ma-mcp"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "ma-core",
  "ma-security",
@@ -1769,7 +1769,7 @@ dependencies = [
 
 [[package]]
 name = "ma-persistence"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "chrono",
  "ma-types",
@@ -1782,7 +1782,7 @@ dependencies = [
 
 [[package]]
 name = "ma-planning"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "chrono",
  "ma-types",
@@ -1792,7 +1792,7 @@ dependencies = [
 
 [[package]]
 name = "ma-sandbox"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "ma-mapping",
  "ma-types",
@@ -1802,7 +1802,7 @@ dependencies = [
 
 [[package]]
 name = "ma-security"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "base64 0.23.1",
  "chacha20poly1305",
@@ -1823,7 +1823,7 @@ dependencies = [
 
 [[package]]
 name = "ma-types"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "chrono",
  "hex",
@@ -1837,7 +1837,7 @@ dependencies = [
 
 [[package]]
 name = "ma-ui"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "axum",
  "chrono",
@@ -1853,7 +1853,7 @@ dependencies = [
 
 [[package]]
 name = "ma-validation"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "chrono",
  "ma-connector-sdk",
@@ -1913,7 +1913,7 @@ dependencies = [
 
 [[package]]
 name = "migrate-anything"
-version = "1.0.0-rc.1"
+version = "0.9.0"
 dependencies = [
  "anyhow",
  "clap",

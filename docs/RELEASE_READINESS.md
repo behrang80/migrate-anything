@@ -1,4 +1,4 @@
-# Release readiness report — 1.0.0-rc.1
+# Release readiness report — 0.9.0 (previously numbered 1.0.0-rc.1)
 
 Date: 2026-11-23 · Prepared for owner review · Pushed to a private GitHub repository; **no
 release published**. Studio (the web interface) was added after the first candidate build.
